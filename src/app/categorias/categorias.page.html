@@ -1,0 +1,99 @@
+<ion-header>
+  <ion-toolbar color="warning">
+    <ion-title>Categorias</ion-title>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="cat-bg">
+  <div class="cat-container">
+    <!-- Top bar -->
+    <div class="topbar">
+      <h2 class="brand">Sweet Moments</h2>
+      <nav class="navlinks">
+        <a [routerLink]="['/home']">Volver</a>
+      </nav>
+    </div>
+
+    <!-- Buscador -->
+    <ion-searchbar
+      placeholder="Busca tortas, postres, sabores…"
+      [(ngModel)]="query"
+      (ionInput)="applyFilters()"
+      class="sm-search">
+    </ion-searchbar>
+
+    <!-- Filtros -->
+    <div class="chips">
+      <ion-chip
+        *ngFor="let c of categorias"
+        (click)="selectCategoria(c.key)"
+        [class.active]="c.key === categoriaActiva">
+        <ion-label>{{ c.label }}</ion-label>
+      </ion-chip>
+    </div>
+
+    <!-- Grid de productos -->
+    <div class="grid">
+  <article class="card">
+    <div class="thumb">
+      <img src="assets/img/torta_frutos_rojos.png" alt="Torta Frutos Rojos" />
+      <span class="pill pill-green">Popular</span>
+    </div>
+    <div class="info">
+      <h3>Torta Frutos Rojos</h3>
+      <p class="desc">Bizcocho de vainilla, crema y berries frescos.</p>
+      <div class="meta">
+        <span class="precio">$18.990</span>
+        <ion-button size="small" class="ver-btn">Ver</ion-button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="thumb">
+      <img src="assets/img/vasos_tiramisu.png" alt="Vasos Tiramisú" />
+      <span class="pill pill-rose">Nuevo</span>
+    </div>
+    <div class="info">
+      <h3>Vasos Tiramisú</h3>
+      <p class="desc">Capas de mascarpone, bizcocho y café.</p>
+      <div class="meta">
+        <span class="precio">$4.990</span>
+        <ion-button size="small" class="ver-btn">Ver</ion-button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="thumb">
+      <img src="assets/img/trufas_cacao.png" alt="Trufas Cacao" />
+      <span class="pill pill-cocoa">Popular</span>
+    </div>
+    <div class="info">
+      <h3>Trufas Cacao</h3>
+      <p class="desc">70% cacao, suaves y cremosas.</p>
+      <div class="meta">
+        <span class="precio">$6.990</span>
+        <ion-button size="small" class="ver-btn">Ver</ion-button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="thumb">
+      <img src="assets/img/tartas_frutas.png" alt="Tartaleta Frutal" />
+      <span class="pill pill-amber">Nuevo</span>
+    </div>
+    <div class="info">
+      <h3>Tartaleta Frutal</h3>
+      <p class="desc">Crema pastelera y frutas frescas de temporada.</p>
+      <div class="meta">
+        <span class="precio">$7.990</span>
+        <ion-button size="small" class="ver-btn">Ver</ion-button>
+      </div>
+    </div>
+  </article>
+</div>

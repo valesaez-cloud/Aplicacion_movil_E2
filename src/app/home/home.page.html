@@ -1,20 +1,56 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+<ion-header>
+  <ion-toolbar color="warning">
+    <ion-title>Home</ion-title>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="page">
+    <div class="cat-container">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+      <!-- LOGO -->
+      <div class="logo-wrap">
+        <img src="assets/img/logo.png" alt="Sweet Moments" class="logo" />
+      </div>
+
+      <!-- TEXTO PRINCIPAL -->
+      <div class="card-main">
+        <h2 class="title">Hola {{userNombre}}</h2>
+        <p class="lead">
+          Pastelería artesanal con ingredientes frescos. Tortas, tartas y postres a pedido.
+        </p>
+
+        <!-- BOTONES -->
+        <ion-button expand="block" class="sm-btn" routerLink="/categorias">
+          Ver categorías
+        </ion-button>
+
+        <ion-button expand="block" class="sm-btn" routerLink="/contacto">
+          Contáctanos
+        </ion-button>
+      </div>
+
+      <!-- SEGUIMIENTO -->
+      <div class="track">
+        <ion-label>Ingresa tu código (ej: SM-1023)</ion-label>
+        <ion-input placeholder="SM-1023"></ion-input>
+
+        <ion-button expand="block" class="sm-btn">
+          Seguir
+        </ion-button>
+      </div>
+
+      <!-- SABORES DE TEMPORADA -->
+      <div class="section-title">Sabores de temporada</div>
+      <div class="chips">
+        <ion-chip *ngFor="let s of ['Vainilla','Chocolate','Frutilla','Avellana','Limón']">
+          <ion-label>{{ s }}</ion-label>
+        </ion-chip>
+      </div>
+
+    </div>
   </div>
 </ion-content>

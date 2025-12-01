@@ -1,0 +1,21 @@
+
+<ion-header>
+  <ion-toolbar color="warning">
+    <ion-title>Pedidos</ion-title>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-item *ngFor="let p of pedidos">
+  <ion-thumbnail slot="start">
+    <img [src]="p.strMealThumb">
+  </ion-thumbnail>
+
+  <ion-label>
+    <h2>{{ p.strMeal }}</h2>
+    <p>Pastelería artesanal</p>
+    <p><strong>Estado:</strong> Entregado</p>
+  </ion-label>
+</ion-item>

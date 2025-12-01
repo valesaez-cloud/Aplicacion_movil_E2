@@ -1,0 +1,57 @@
+<ion-header>
+  <ion-toolbar color="warning">
+    <ion-title>Contáctanos</ion-title>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="cat-bg">
+  <div class="cat-container">
+
+    <div class="topbar">
+      <h2 class="brand">Sweet Moments</h2>
+      <nav class="navlinks">
+        <a routerLink="/home" class="volver-link">Volver</a>
+      </nav>
+    </div>
+
+    <div class="logo-wrap">
+      <img src="assets/img/logo.png" alt="Sweet Moments" class="logo" />
+    </div>
+
+
+    <p class="subtitle">
+      ¿Quieres hacer un pedido especial?<br />
+      ¡Estamos felices de atenderte!
+    </p>
+
+    <ion-card class="contact-card">
+      <ion-card-content>
+        <ion-item>
+          <ion-label position="floating">Nombre</ion-label>
+          <ion-input type="text"></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="floating">Correo</ion-label>
+          <ion-input type="email"></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="floating">Mensaje</ion-label>
+          <ion-textarea rows="4"></ion-textarea>
+        </ion-item>
+
+        <ion-button expand="block" class="btn-send">Enviar mensaje</ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <div class="contact-info">
+      <p><ion-icon name="call-outline"></ion-icon> +56 9 8888 9999</p>
+      <p><ion-icon name="mail-outline"></ion-icon> contacto@sweetmoments.cl</p>
+      <p><ion-icon name="location-outline"></ion-icon> La Florida, Santiago de Chile</p>
+    </div>
+  </div>
+</ion-content>

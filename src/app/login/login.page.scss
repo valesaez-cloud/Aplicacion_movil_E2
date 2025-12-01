@@ -1,0 +1,87 @@
+
+
+.register-container {
+  width: 88%;
+  max-width: 340px;
+  margin: 40px auto 24px;
+  background: #e9d6a0;
+  border: 10px solid #d8c18b;
+  border-radius: 14px;
+  padding: 18px 18px 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.logo-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+.logo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: none;
+  box-shadow: none;
+  animation: float 3s ease-in-out infinite;
+}
+
+.title {
+  text-align: center;
+  margin: 8px 0 14px;
+  font-family: 'Prata', serif; /* o la que elegiste */
+  font-size: 28px;
+  color: #5b482a;
+}
+
+.register-card {
+  background: rgba(255,255,255,0.75);
+  border-radius: 14px;
+  padding: 10 px 15px;     /* antes era mayor */
+  width: 90%;             /* ACHICA EL CUADRO */
+  margin: 0 auto;         /* centrar */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+ion-item { --background: transparent; margin-top: 6px; }
+
+.terms-item {
+  --background: transparent;
+  margin: 4px;
+  font-size: 0.8rem;
+  color: #6c5c33;
+}
+
+.sm-btn {
+  margin-top: 14px;
+  --background: #b8cc88;              /* verde pastel suave */
+  --background-activated: #a9bf78;
+  --background-focused: #a9bf78;
+  --border-radius: 12px;
+  --color: #42351c;
+  font-weight: 600;
+}
+
+.register-text {
+  text-align: center;
+  margin: 12px 0 4px;
+  font-size: 0.95rem;
+  color: #6c5c33;
+}
+.register-text a {
+  color: #8b5e3c;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dashed #8b5e3c;
+}
+
+/* 🌸 Animación flotante para el logo */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px); }}

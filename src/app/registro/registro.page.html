@@ -1,0 +1,52 @@
+<ion-content>
+  <div class="register-container">
+
+    <div class="logo-wrap">
+      <img src="../../assets/img/logo.png" alt="Sweet Moments" class="logo">
+    </div>
+
+    <h1 class="title">Registrate</h1>
+
+    <ion-card class="register-card">
+      <ion-card-content>
+
+        <ion-item>
+          <ion-label position="floating">Nombre</ion-label>
+          <ion-input [(ngModel)]="nombre" type="text"></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="floating">Correo</ion-label>
+          <ion-input [(ngModel)]="email" type="email"></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="floating">Telefono</ion-label>
+          <ion-input [(ngModel)]="telefono" type="tel"></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="floating">Contraseña</ion-label>
+          <ion-input [(ngModel)]="password" type="password"></ion-input>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="floating">Confirmar contraseña</ion-label>
+          <ion-input [(ngModel)]="password2" type="password"></ion-input>
+        </ion-item>
+
+        <ion-item lines="none" class="terms-item">
+          <ion-checkbox [(ngModel)]="acepta" slot="start"></ion-checkbox>
+          <ion-label>Acepto los Términos y la Política de Privacidad</ion-label>
+        </ion-item>
+
+        <ion-button expand="block" class="sm-btn" (click)="registrar()">Crear cuenta </ion-button>
+
+        <p class="register-text"> ¿Ya tienes cuenta? <a routerLink="/login">Iniciar sesión</a>
+        </p>
+
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>
