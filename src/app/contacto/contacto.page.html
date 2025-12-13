@@ -24,6 +24,7 @@
 
     <p class="subtitle">
       ¿Quieres hacer un pedido especial?<br />
+      Puedes adjuntar fotografia de referencia de tu pedido
       ¡Estamos felices de atenderte!
     </p>
 
@@ -44,7 +45,11 @@
           <ion-textarea rows="4"></ion-textarea>
         </ion-item>
 
+        <ion-button expand="block" color="warning" (click)="tomarFoto()"> Adjuntar foto </ion-button>
+        <ion-img *ngIf="foto" [src]="foto" style="margin-top: 16px; border-radius: 12px;"> </ion-img>
+
         <ion-button expand="block" class="btn-send">Enviar mensaje</ion-button>
+
       </ion-card-content>
     </ion-card>
 

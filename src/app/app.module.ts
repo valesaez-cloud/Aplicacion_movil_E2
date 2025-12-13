@@ -8,7 +8,7 @@ import { AppRoutingModule } from './app-routing.module';
 
 
 import { HttpClientModule } from '@angular/common/http';
-import { SQLite } from '@awesome-cordova-plugins/sqlite/ngx';
+//import { SQLite } from '@awesome-cordova-plugins/sqlite/ngx';
 import { FormsModule } from '@angular/forms';
 
 @NgModule({
@@ -22,7 +22,7 @@ import { FormsModule } from '@angular/forms';
   ],
   providers: [
     { provide: RouteReuseStrategy, useClass: IonicRouteStrategy }, 
-    { provide: SQLite, useClass: SQLite }
+    //{ provide: SQLite, useClass: SQLite }
   ],
   bootstrap: [AppComponent],
 })

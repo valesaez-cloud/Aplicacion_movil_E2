@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { AlertController } from '@ionic/angular';
 import { Router } from '@angular/router';
-import { DataservicesService } from '../services/dataservices';
+//import { DataservicesService } from '../services/dataservices';
 
 @Component({
   selector: 'app-registro',
@@ -24,7 +24,7 @@ export class RegistroPage implements OnInit {
   constructor(
     private alertCtrl: AlertController,
     private router: Router,
-    private dataServices: DataservicesService
+    //private dataServices: DataservicesService
   ) {}
 
   ngOnInit() {}
@@ -65,11 +65,14 @@ export class RegistroPage implements OnInit {
     if (this.password2 !== this.password) { await this.mostrarAlerta('No coinciden', 'Las contraseñas no coinciden'); return; }
     if (!this.acepta) { await this.mostrarAlerta('Términos', 'Debes aceptar los términos para continuar'); return; }
 
-    // Guardar “usuario” de demo en LocalStorage:
-    //const user = { nombre: this.nombre, email: this.email };
-    //localStorage.setItem('sm_registered_user', JSON.stringify(user));
 
-   const success = await this.dataServices.registerUser(
+    // Bloquear despues
+    const user = { nombre: this.nombre, email: this.email };
+    localStorage.setItem('sm_registered_user', JSON.stringify(user));
+
+    // Desbloquear Despues
+
+   /* const success = await this.dataServices.registerUser(
     this.nombre,
     this.email,
     this.telefono,
@@ -86,5 +89,6 @@ export class RegistroPage implements OnInit {
   } else {
     await this.mostrarAlerta('Error', 'El correo ya está registrado');
   }
+    */
 }
 }

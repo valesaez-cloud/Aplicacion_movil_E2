@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { AlertController } from '@ionic/angular';
 import { Router } from '@angular/router';
-import { DataservicesService } from '../services/dataservices';
+//import { DataservicesService } from '../services/dataservices';
 
 @Component({
   selector: 'app-login',
@@ -17,7 +17,7 @@ export class LoginPage implements OnInit {
   constructor(
     private alertController: AlertController,
     private router: Router,
-    private dataServices: DataservicesService
+//  private dataServices: DataservicesService
   ) {}
 
   ngOnInit() {}
@@ -42,15 +42,19 @@ export class LoginPage implements OnInit {
     if (this.password.length < 6) { return this.alerta('Error', 'La contraseña debe tener mínimo 6 caracteres.'); }
 
 
-  //await this.alerta('Listo', 'Inicio de sesión exitoso');
-  //localStorage.setItem('usuarioActivo', 'true');
+  // bloquear despues
 
-  // Consultar en SQLite si existe el usuario
-  const ok = await this.dataServices.loginUser(this.email, this.password);
+  await this.alerta('Listo', 'Inicio de sesión exitoso');
+  localStorage.setItem('usuarioActivo', 'true');
+
+  // desbloquear despues
+  
+  /*const ok = await this.dataServices.loginUser(this.email, this.password);
 
     if (!ok) {
       return this.alerta('Error', 'Correo o contraseña incorrectos.');
     }
+      */
 
     // Si las credenciales son correctas:
   await this.alerta('Listo', 'Inicio de sesión exitoso');
